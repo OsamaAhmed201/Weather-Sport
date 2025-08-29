@@ -1,84 +1,457 @@
-*{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
-.all-home{
-    background-color: #1e202b !important ;
+
+.all-home {
+    background-color: #1e202b !important;
 }
-.navbar{
+
+.navbar {
     background-color: rgba(22, 26, 25, 0.678) !important;
 }
-.navbar a{
-color: white;
-font-size: larger;
-margin: 10px;
-padding: 30px 0px;
+
+.navbar a {
+    color: white;
+    font-size: larger;
+    margin: 10px;
+    padding: 15px 0px;
 }
-.home{
+
+.home {
     background-image: url(../imgs/banner.png);
     background-size: cover;
     background-position: center center;
     height: 60vh;
 }
-.title_today{
+
+.title_today {
     background-color: #1e202b;
     color: rgb(186, 184, 184);
 }
-.all_contian_today{
+
+.all_contian_today {
     background-color: #252734;
     color: white;
     height: 260px;
     border: solid 1.5px rgb(51, 49, 49);
 }
-.grad_temporray{
+
+.grad_temporray {
     font-size: 60px;
     font-weight: 700;
 }
 
-.all_tomorow{
+.all_tomorow {
     background-color: #1e1f29;
     color: white;
 }
-.title_tomorow{
-background-color: #191b24;
-color: rgb(186, 184, 184);
+
+.title_tomorow {
+    background-color: #191b24;
+    color: rgb(186, 184, 184);
 }
 
-.h-card{
-   height: 260px;
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   border: solid 1.5px rgb(51, 49, 49);
+.h-card {
+    height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid 1.5px rgb(51, 49, 49);
 }
 
-.Desc_tomorow,#desc {
+.Desc_tomorow,
+#desc {
     color: rgb(58, 58, 244);
     margin-top: 20px;
 }
-.max_grad{
+
+.max_grad {
     margin-bottom: 10px;
 }
 
-.f_icons{
-font-size: 26px;
-margin: 2px;
-}
-.f_icons:hover{
-    color: rgb(146, 127, 105);
-}
-.end_footer{
-    background-color: #272933;
-     color: white;
-}
-.a_icon{
-    color: white;
-}
-.nav-link:hover{
-    color: rgb(96, 96, 239);
-}
-.nav-link:focus{
-    color: rgb(96, 96, 239) !important; 
+.f_icons {
+    font-size: 26px;
+    margin: 2px;
 }
 
+.f_icons:hover {
+    color: rgb(146, 127, 105);
+}
+
+.end_footer {
+    background-color: #272933;
+    color: white;
+}
+
+.a_icon {
+    color: white;
+}
+
+.nav-link:hover {
+    color: rgb(96, 96, 239);
+}
+
+.nav-link:focus {
+    color: rgb(96, 96, 239) !important;
+}
+
+/* start news */
+/* From Uiverse.io by gharsh11032000 */
+.button {
+    position: relative;
+    width: 120px;
+    height: 40px;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    justify-content: center;
+    border: none;
+    padding: 12px;
+    gap: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.button::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    left: -4px;
+    top: -1px;
+    margin: auto;
+    width: 128px;
+    height: 48px;
+    border-radius: 10px;
+    background: linear-gradient(-45deg, #e81cff 0%, #40c9ff 100%);
+    z-index: -10;
+    pointer-events: none;
+    transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.button::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(-45deg, #fc00ff 0%, #00dbde 100%);
+    transform: translate3d(0, 0, 0) scale(0.95);
+    filter: blur(20px);
+}
+
+.button:hover::after {
+    filter: blur(30px);
+}
+
+.button:hover::before {
+    transform: rotate(-180deg);
+}
+
+.button:active::before {
+    scale: 0.7;
+}
+
+.contant_news {
+    width: 90% !important;
+}
+
+.img_card {
+    width: 100%;
+    border-radius: 30px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.card {
+    border-radius: 30px;
+
+}
+
+.pt-5 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+
+}
+
+.up {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+}
+
+.down {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+}
+
+.card1 {
+    width: 50PX;
+    height: 50PX;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 90px 5px 5px 5px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+
+.instagram {
+    margin-top: 1.5em;
+    margin-left: 1.2em;
+    fill: #cc39a4;
+}
+
+.card2 {
+    width: 50PX;
+    height: 50PX;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 5px 90px 5px 5px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+
+.facebook {
+    margin-top: 1.5em;
+    margin-left: -.9em;
+    fill: #03A9F4;
+}
+
+.card3 {
+    width: 50PX;
+    height: 50PX;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 5px 5px 5px 90px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+
+
+
+.card4 {
+    width: 50PX;
+    height: 50PX;
+    outline: none;
+    border: none;
+    background: white;
+    border-radius: 5px 5px 90px 5px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    transition: .2s ease-in-out;
+}
+
+.gmail {
+    margin-top: -.9em;
+    margin-left: -1.2em;
+    fill: #f14336;
+}
+
+.card1:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #cc39a4;
+}
+
+.card1:hover .instagram {
+    fill: white;
+}
+
+.card2:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #1877f2;
+}
+
+.card2:hover .facebook {
+    fill: white;
+}
+
+.card3:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #1877f2;
+
+}
+
+.card3:hover .whatsapp {
+    fill: white;
+}
+
+.card4:hover {
+    cursor: pointer;
+    scale: 1.1;
+    background-color: #FF0004;
+}
+
+.card4:hover .gmail {
+    fill: white;
+}
+
+.tw-clubs {
+    color: #1877f2;
+}
+
+.card3:hover .tw-clubs {
+    color: white;
+}
+
+.icon_social_s_g {
+    color: rgb(250, 59, 59);
+
+}
+
+.icon_social_s_g:hover {
+    background-color: rgb(250, 59, 59);
+    color: white;
+}
+
+.icon_social_f_w {
+    color: #1877f2;
+
+}
+
+.icon_social_f_w:hover {
+    background-color: #1877f2;
+    color: white;
+
+}
+
+.fa-facebook:hover {
+    background-color: #1877f2;
+    color: white;
+}
+
+.icons_detiles i {
+    padding: 5px;
+    border-radius: 50%;
+    background-color: #d6dde0c2;
+    font-size: 20px;
+}
+
+.name_club {
+    font-weight: 700;
+    color: #1877f2;
+    font-size: 35px;
+}
+
+b {
+    color: #1877f2;
+}
+
+.desc_caption {
+    color: rgb(73, 72, 69);
+}
+
+.img_detiles {
+    border-radius: 20px;
+}
+
+/* \\ */
+.name_player {
+    text-align: center;
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.name_player_c {
+    font-size: 25px;
+    font-weight: 700;
+    color: rgb(44, 26, 26);
+}
+
+.all_contant_player {
+    border-radius: 20px;
+    background-color: #cde2e2;
+
+}
+
+.Icon_tw {
+    padding: 10px;
+    border-radius: 50%;
+    background-color: #03A9F4;
+    color: white;
+    font-size: 20px;
+}
+
+
+.Icon_ins {
+    padding: 10px;
+    border-radius: 50%;
+    background-color: #f40303;
+    color: white;
+    font-size: 20px;
+
+}
+
+.Icon_ins:hover {
+    background-color: #b60b0b;
+    transition: 0.5s;
+    color: rgb(231, 209, 209);
+}
+
+.Icon_tw:hover {
+    background-color: #3389b1;
+    transition: 0.5s;
+    color: rgb(231, 209, 209);
+}
+
+.icon_player {
+    position: absolute;
+    top: 110%;
+    transition: 0.5s;
+    width: 100%;
+    left: 0;
+    right: 0;
+    background-color: #dfe2e2e7;
+}
+
+.all_contant_player:hover .icon_player {
+    top: 90%;
+}
+
+.player_img {
+    background-color: #cfdff5;
+    padding: 10px;
+}
+
+.card {
+    background-color: #b9d7d856;
+    transition: 0.5s;
+}
+.card:hover{
+    background-color: #92a8a88e;
+}
+
+
+
+#leagueInput,
+#leagues {
+    display: none;
+}
+
+/* عند تصغير الشاشة، يتم إظهار datalist وإخفاء الأزرار */
+@media (max-width: 768px) {
+    .btn_search {
+        display: none;
+    }
+
+    #leagueInput {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        font-size: 16px;
+    }
+}

@@ -21,18 +21,18 @@ var apiRespons;
 var reaponsData;
 monthName = ['jan', 'Feb', 'March', 'April', 'May', 'June', 'Aug', 'spet', 'Oct', 'Nov', 'Dec']
 days = [
-  "Sunday",
-  "Monday",
-  "Tuesday",
-  "wendnesday",
-  "Thursday",
-  "Friday",
-  "Saturday",
+  "Sunday",//1
+  "Monday",//2
+  "Tuesday",//3
+  "wendnesday",//4
+  "Thursday",//5
+  "Friday",//6
+  "Saturday",//7
 
 ]
 
 async function getDataWeather() {
-  apiRespons = await fetch(`http://api.weatherapi.com/v1/forecast.json?key=e9333a9ba36c4ab98f0225607233004&q=${currentCity}&days=3`)
+  apiRespons = await fetch(`https://api.weatherapi.com/v1/forecast.json?key=9a7f710d05c14709986223231251703&q=${currentCity}&days=3`)
   reaponsData = await apiRespons.json()
  
 
@@ -43,6 +43,7 @@ getDataWeather()
 
 function displayToday() {
   let date = new Date();
+  //هنا بجيب اليوم رقم كام فى الاسبوع
   asm_day.innerHTML = days[date.getDay()];
   tarkh_day.innerHTML = `${date.getDate()} ${monthName[date.getMonth()]}`
   locations.innerHTML = reaponsData.location.name;
