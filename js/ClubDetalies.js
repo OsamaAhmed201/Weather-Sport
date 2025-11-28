@@ -6,14 +6,14 @@ let ClusDetails = [];
 let CurrentPlayer = [];
 
 
-async function getClubDetailes() {
-    let respons = await fetch(`https://www.thesportsdb.com/api/v1/json/3/lookupteam.php?id=${cludId}`)
-    respict = await respons.json();
-    ClusDetails = respict.teams[0];
-    displayCulbDetailes()
+// async function getClubDetailes(cludId) {
+//     let respons = await fetch(`https://www.thesportsdb.com/api/v1/json/3/lookupteam.php?id=${cludId}`)
+//     respict = await respons.json();
+//     ClusDetails = respict.teams[0];
+//     displayCulbDetailes()
 
-}
-getClubDetailes()
+// }
+// getClubDetailes('133602')
 
 async function player() {
     let person = await fetch(`https://www.thesportsdb.com/api/v1/json/3/lookup_all_players.php?id=${cludId}`)
