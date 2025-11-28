@@ -57,9 +57,9 @@ function displayCulbDetailes() {
 function displayPlayer() {
     var Cartona = ``;
     for (var i = 0; i < CurrentPlayer.length; i++) {
-        Cartona += `  <div class="col-lg-3 col-md-6 gx-3 gy-3  " >
+        Cartona += `  <div class="col-lg-3 col-md-6 gx-3 gy-3  img_detilesPalyer" >
                 <div  onclick="window.location.href='Players.html?id=' + ${CurrentPlayer[i].idPlayer} "  class="all_contant_player position-relative p-3 overflow-hidden ">
-                    <img src="${CurrentPlayer[i].strCutout}" class="w-100 mx-auto" alt="">
+                    <img src="${CurrentPlayer[i].strCutout}" class="w-100 mx-auto plyerimg" alt="${ CurrentPlayer[i].strPlayer}">
                     <div class="caption_palyer ">
                         <h4 class="text-center pb-2 name_player_c">${CurrentPlayer[i].strPlayer}</h4>
                         <p><b>Team :</b>${CurrentPlayer[i].strTeam}</p>

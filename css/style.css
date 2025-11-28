@@ -310,22 +310,27 @@
 
 .icon_social_s_g {
     color: rgb(250, 59, 59);
-
+font-size: 30px !important;
+padding: 8px !important;
 }
 
 .icon_social_s_g:hover {
     background-color: rgb(250, 59, 59);
     color: white;
+   
 }
 
 .icon_social_f_w {
     color: #1877f2;
-
+font-size: 30px !important;
+padding: 10px;
+margin: 5px !important;
 }
 
 .icon_social_f_w:hover {
     background-color: #1877f2;
     color: white;
+
 
 }
 
@@ -442,7 +447,7 @@ b {
     display: none;
 }
 
-/* عند تصغير الشاشة، يتم إظهار datalist وإخفاء الأزرار */
+
 @media (max-width: 768px) {
     .btn_search {
         display: none;
@@ -454,4 +459,17 @@ b {
         padding: 10px;
         font-size: 16px;
     }
+}
+#newsData {
+    cursor: pointer;
+}
+.img_detilesPalyer,.plyerss{
+    cursor: pointer;
+  
+}
+.plyerimg{
+    transition: 0.5s;
+}
+.img_detilesPalyer:hover .plyerimg  {
+    scale: 0.9;
 }

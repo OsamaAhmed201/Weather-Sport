@@ -17,8 +17,9 @@ displayDetails()
 
 function displayCulbDetailes() {
 
-    var Cartona = `   <div class="col-md-5">
-                <img src="${playerData.strRender}" class="w-100 img_detiles player_img" alt="">
+    var Cartona = `   <div class="col-md-5 plyerss ">
+    
+                <img src="${playerData.strRender}" class="w-100 img_detiles player_img " alt="${playerData.strPlayer}">
             </div>
             <div class="col-md-7">
                 <h4 class="h2 name_club">${playerData.strPlayer}</h4>
@@ -27,7 +28,7 @@ function displayCulbDetailes() {
                 <p class="desc_caption"><b>Nationality: </b>${playerData.strNationality}</p>
                 <p class="desc_caption"><b>Position: </b>${playerData.strPosition}</p>
                 <p class="desc_caption"><b>FormedYear: </b>${playerData.dateBorn}</p>
-                <p class="desc_caption"><b>  market worth: </b>${playerData.strSigning}</p>
+                <p class="desc_caption"><b>  market worth: </b>${playerData.strWage}</p>
 
 
                 <div class="icons_detiles">
